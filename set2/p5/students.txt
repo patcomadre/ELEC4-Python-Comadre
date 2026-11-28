@@ -1,0 +1,5 @@
+2023-001|John Patrick Comadre|BSIT 4A|88.00
+2023-002|Maria Santos|BSIT 4A|92.00
+2023-003|Juan Cruz|BSIT 4A|78.00
+2023-004|Ana Reyes|BSIT 4B|85.50
+2023-005|Pedro Garcia|BSIT 4A|80.00
