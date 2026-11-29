@@ -69,6 +69,7 @@ python set2/p8/p8_inheritance.py
 
 ### P6 – Recursion Toolkit
 ![P6 factorial and fibonacci](set2/p6/screenshots/p6_1_factorial_and_fibonacci.png)
+![P6 fibonacci after fix](set2/p6/screenshots/p6_5_fibonacci_after_fix.png)
 ![P6 sum of numbers](set2/p6/screenshots/p6_2_sum_of_numbers.png)
 ![P6 recursive search](set2/p6/screenshots/p6_3_search_found_and_not_found.png)
 
