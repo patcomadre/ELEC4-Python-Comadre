@@ -27,12 +27,14 @@ def fibonacci(n):
 
 
 # FIRST N TERMS (pang-display ng sequence, recursive din, walang loop)
+# Nagsisimula sa fibonacci(1) para yung huling term ay ang nth number mismo
+# (halimbawa n = 7 -> 1, 1, 2, 3, 5, 8, 13, at 13 ang 7th Fibonacci number)
 # Base case     : kapag n ay 0, wala nang term -> empty list
-# Recursive call: fibonacci_terms(n - 1) + [fibonacci(n - 1)]
+# Recursive call: fibonacci_terms(n - 1) + [fibonacci(n)]
 def fibonacci_terms(n):
     if n == 0:
         return []
-    return fibonacci_terms(n - 1) + [fibonacci(n - 1)]
+    return fibonacci_terms(n - 1) + [fibonacci(n)]
 
 
 # SUM OF NUMBERS 1 to n
@@ -91,7 +93,7 @@ def main():
         elif choice == "2":
             # may limit kasi bumabagal ang fibonacci pag malaki ang n
             n = ask_whole_number("Enter n (1-25): ", 1, 25)
-            print(f"The {n}th Fibonacci number is {fibonacci(n)}")
+            print(f"Fibonacci number #{n} is {fibonacci(n)}")
             terms = fibonacci_terms(n)
             print(f"First {n} terms: {', '.join(str(t) for t in terms)}")
         elif choice == "3":
